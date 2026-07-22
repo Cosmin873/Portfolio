@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: auto;
+  display: block;
+}
+
+html,
+body {
+  min-height: 100vh;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  line-height: 1.5;
+  font-family: sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+i {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hidden {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+/* 
+     - reference
+      - cap tractor
+      - semiremorca
+      - sofer/i
+      - data incarcarii
+      - slot incarcare
+      - locatia incarcarii
+      - km pana la destinatie
+      - data descarcarii
+      - locatia descarcarii
+      - slot descarcare
+      - eta descarcare (calculare km / 70 in functie de timp se adauga pauza de 45, apoi timpul de acum + ce s-a calculat)
+      - pret:
+      - km gol
+      - km plin
+      - pret / km
+      - client
+
+      + optiunea de adaugare notite
+
+      wrap into a <form>
+*/

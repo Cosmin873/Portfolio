@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="./css/style.css" rel="stylesheet" />
+    <link href="./css/general.css" rel="stylesheet" />
+    <script defer src="./js/script.js"></script>
+    <title>Logistics Center</title>
+  </head>
+  <body>
+    <section class="orders__container flex">
+      <header class="filter-bar" id="filter">
+        <form
+          method="get"
+          action="/api/v1/orders/"
+          class="search-form"
+          id="search-form"
+        >
+          <select
+            class="filter-client"
+            id="filter-client"
+            name="comanda.client"
+          >
+            <!-- "Transgor", "DSV", "GEODIS", "Kuehne & Nagel", "Fercam", "Redfast logistics" -->
+            <option value="" disabled selected>Client</option>
+            <option value="DSV">DSV</option>
+            <option value="Transgor">Transgor</option>
+            <option value="Geodis">Geodis</option>
+            <option value="Kuehne & Nagel">Kuehne & Nagel</option>
+            <option value="Fercam">Fercam</option>
+            <option value="Redfast">Redfast</option>
+          </select>
+
+          <select class="filter-ct" id="filter-ct" name="ansamblu.ct">
+            <option value="" disabled selected>Cap Tractor</option>
+            <option value="AG97AKI">AG97AKI</option>
+            <option value="AG 113 DMG">AG 113 DMG</option>
+            <option value="AG 31 CCC">AG 31 CCC</option>
+          </select>
+
+          <select class="filter-sr" id="filter-sr" name="ansamblu.sr">
+            <option value="" disabled selected>Semiremorca</option>
+            <option value="B133QWS">B133QWS</option>
+            <option value="B 994 YLC">B 994 YLC</option>
+            <option value="B 125 PRO">B 125 PRO</option>
+            <option value="B 123 ZXC">B 123 ZXC</option>
+          </select>
+
+          <select class="filter-sofer" id="filter-sofer" name="ansamblu.sofer1">
+            <option value="" disabled selected>Sofer</option>
+            <option value="Cosmin Andreiescu">Cosmin Andreiescu</option>
+            <option value="Cosmin Ionut Andreiescu">
+              Cosmin Ionut Andreiescu
+            </option>
+            <option value="Cosmin Ionut">Cosmin Ionut</option>
+            <option value="Cristofor Columb">Cristofor Columb</option>
+            <option value="Mos Craciun">Mos Craciun</option>
+            <option value="Jackie Chan">Jackie Chan</option>
+          </select>
+          <button type="submit">Cauta</button>
+        </form>
+      </header>
+      <ul class="orders-list">
+        <!-- <div class="created-at-info">
+        <p>Created at</p>
+        <p>09/07/2026</p>
+      </div> -->
+        <!-- <div class="order" data-id="i2eindaksd">
+        <header class="order__header">
+          <button class="order__toggle">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+          <span class="order__client">Transgor</span>
+          <span class="order__ct">🚚 AG 15 NWJ</span>
+          <span class="symbol">/</span>
+          <span class="order__sr">B 116 WDS</span>
+          <span class="order__sofer">👤 Cosmin Andreiescu</span>
+          <span class="order__incarcare">📍 Le Mans</span>
+          <span class="symbol">→</span>
+          <span class="order__descarcare">Valladolid</span>
+          <span class="order__data_inc">11 Jun 16:30</span>
+          <span class="symbol">→</span>
+          <span class="order__data_desc">12 Jun 08:00</span>
+          <span class="order__pret">2200 €</span>
+          <button class="order__menu">⋮</button>
+        </header>
+        <div class="order__details"></div>
+      </div> -->
+      </ul>
+    </section>
+    <article class="pagination-container flex" id="pagination">
+      <ul class="pagination-list flex">
+        <li class="pagination-page">1</li>
+        <li class="pagination-page">2</li>
+        <li class="pagination-page">3</li>
+        <li class="pagination-page">4</li>
+      </ul>
+      <div class="limit-container">
+        <select name="limit" id="limit" class="limit-select">
+          <option value="5" selected>5</option>
+          <option value="10">10</option>
+        </select>
+      </div>
+    </article>
+    <article class="insert-order-container">
+      <h2>Insert Order</h2>
+      <form class="insert-order-form grid" id="insert-order-form">
+        <div class="insert-reference">
+          <!-- Referinta -->
+          <label for="reference">Referinta</label><br />
+          <input
+            type="text"
+            placeholder="65dc4rtq265bn1"
+            class="reference"
+            id="reference"
+            name="reference"
+            required
+            value="ref123123"
+          />
+        </div>
+        <div class="insert-ct">
+          <!-- Cap tractor -->
+          <label for="cap-tractor">Cap Tractor</label><br />
+          <input
+            type="text"
+            class="cap-tractor"
+            id="cap-tractor"
+            name="ct"
+            placeholder="AG 26 AES"
+            required
+            value="AG 26 AES"
+          />
+        </div>
+        <div class="insert-sr">
+          <!-- Semiremorca -->
+          <label for="semiremorca">Semiremorca</label><br />
+          <input
+            type="text"
+            class="semiremorca"
+            id="semiremorca"
+            name="sr"
+            placeholder="B 994 YLC"
+            required
+            value="B 994 YLC"
+          />
+        </div>
+        <div class="insert-sofer">
+          <!-- Sofer -->
+          <label for="sofer1">Sofer</label><br />
+          <input
+            type="text"
+            class="sofer1"
+            id="sofer1"
+            name="sofer1"
+            placeholder="Cristofor Columb"
+            required
+            value="Cristofor Columb"
+          />
+          <i class="fa-solid fa-plus"></i>
+        </div>
+
+        <div class="insert-data-incarcare">
+          <label for="data-incarcare">Data si ora incarcare</label> <br />
+          <input
+            type="date"
+            class="data-incarcare"
+            id="data-incarcare"
+            name="data-incarcare"
+            required
+            value="2026-07-18"
+          />
+          <input
+            type="time"
+            class="slot-incarcare"
+            id="slot-incarcare"
+            name="slot-incarcare"
+            required
+            value="12:23"
+          />
+        </div>
+        <div class="insert-locatie-incarcare">
+          <label for="incarcare1">Locatie Incarcare</label><br />
+          <input
+            type="text"
+            class="incarcare1"
+            id="incarcare1"
+            name="incarcare1"
+            placeholder="Le Mans FR"
+            required
+            value="Le Mans FR"
+          />
+          <i class="fa-solid fa-plus"></i>
+        </div>
+
+        <div class="insert-km-ramasi">
+          <label for="km-ramasi">KM Ramasi > Descarcare</label><br />
+          <input
+            type="number"
+            class="km-ramasi"
+            id="km-ramasi"
+            name="km-ramasi"
+            placeholder="589"
+            required
+            value="589"
+          />
+        </div>
+
+        <div class="insert-data-descarcare">
+          <label for="data-descarcare">Data si ora descarcare</label>
+          <br />
+          <input
+            type="date"
+            class="data-descarcare"
+            id="data-descarcare"
+            name="data-descarcare"
+            required
+            value="2026-07-20"
+          />
+          <input
+            type="time"
+            class="slot-descarcare"
+            id="slot-descarcare"
+            name="slot-descarcare"
+            required
+            value="09:00"
+          />
+        </div>
+        <div class="insert-locatie-descarcare">
+          <label for="descarcare1">Locatie Descarcare</label><br />
+          <input
+            type="text"
+            class="locatie-descarcare"
+            id="descarcare1"
+            name="descarcare1"
+            placeholder="Valladolid ES"
+            required
+            value="Valladolid ES"
+          />
+          <i class="fa-solid fa-plus"></i>
+        </div>
+        <div class="insert-eta-descarcare">
+          <label for="eta-descarcare"></label>ETA Descarcare<br />
+          <input
+            type="text"
+            class="eta-descarcare"
+            id="eta-descarcare"
+            name="eta-descarcare"
+            readonly
+            required
+          />
+          <i class="fa-solid fa-arrows-rotate"></i>
+        </div>
+
+        <div class="insert-price">
+          <label for="price">Pret</label><br />
+          <input
+            type="number"
+            class="price"
+            id="price"
+            name="price"
+            placeholder="2200"
+            required
+            value="2200"
+          />
+          <select class="currency" id="currency" name="currency" required>
+            <option value="eur">EUR</option>
+            <option value="ron">RON</option>
+          </select>
+        </div>
+        <div class="insert-km-gol">
+          <label for="km-gol">KM Gol</label><br />
+          <input
+            type="number"
+            class="km-gol"
+            id="km-gol"
+            name="km-gol"
+            placeholder="80"
+            required
+            value="80"
+          />
+        </div>
+        <div class="insert-km-plin">
+          <label for="km-plin">KM plin</label><br />
+          <input
+            type="number"
+            class="km-plin"
+            id="km-plin"
+            name="km-plin"
+            placeholder="994"
+            required
+            value="994"
+          />
+        </div>
+        <div class="insert-pret-per-km">
+          <label for="pret-per-km">Pret / km</label><br />
+          <input
+            type="number"
+            class="pret-per-km"
+            id="pret-per-km"
+            name="pret-per-km"
+            readonly
+            placeholder="pret / (km gol + km plin) "
+          />
+        </div>
+        <div class="insert-client">
+          <label for="client"></label><br />
+          <select class="client" id="client" name="client" required>
+            <option value="" disabled selected>--Selecteaza un client--</option>
+            <option value="Transgor">Transgor</option>
+          </select>
+        </div>
+
+        <div class="insert-order-btn">
+          <button type="submit" class="btn" id="adauga-comanda-btn">
+            Adauga Comanda
+          </button>
+        </div>
+      </form>
+    </article>
+  </body>
+</html>

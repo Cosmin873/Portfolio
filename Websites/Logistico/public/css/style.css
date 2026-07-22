@@ -1,0 +1,133 @@
+.insert-order-container {
+  text-align: center;
+  padding: 80px 30px;
+}
+
+.insert-order-form {
+  grid-template-columns: repeat(4, 1fr);
+  place-items: start;
+  place-content: center;
+  row-gap: 2rem;
+
+  grid-template-areas:
+    "reference ct sr sofer"
+    "data-incarcare locatie-incarcare  km-gol km-plin"
+    "data-descarcare locatie-descarcare km-ramasi eta-descarcare "
+    "price client pret-per-km add-order";
+}
+
+.insert-reference {
+  grid-area: reference;
+}
+
+.insert-ct {
+  grid-area: ct;
+}
+
+.insert-sr {
+  grid-area: sr;
+}
+.insert-sofer {
+  grid-area: sofer;
+}
+.insert-data-incarcare {
+  grid-area: data-incarcare;
+}
+.insert-locatie-incarcare {
+  grid-area: locatie-incarcare;
+}
+.insert-km-ramasi {
+  grid-area: km-ramasi;
+}
+.insert-data-descarcare {
+  grid-area: data-descarcare;
+}
+.insert-locatie-descarcare {
+  grid-area: locatie-descarcare;
+}
+
+.insert-eta-descarcare {
+  grid-area: eta-descarcare;
+}
+.insert-price {
+  grid-area: price;
+}
+.insert-km-gol {
+  grid-area: km-gol;
+}
+.insert-km-plin {
+  grid-area: km-plin;
+}
+.insert-pret-per-km {
+  grid-area: pret-per-km;
+}
+.insert-client {
+  grid-area: client;
+}
+
+.insert-order-btn {
+  grid-area: add-order;
+}
+
+.orders__container {
+  padding: 9.6rem 3rem;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.orders-list {
+}
+
+.order {
+  background-color: #eee;
+  /* max-width: 70%; */
+  padding: 1.6rem 0;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+}
+
+.order__header {
+  display: grid;
+
+  /* grid-template-columns: repeat(14, 1fr); */
+  grid-template-columns:
+    40px
+    100px
+    80px
+    30px
+    100px
+    150px
+    70px
+    30px
+    100px
+    120px
+    30px
+    130px
+    80px
+    40px;
+
+  /* gap: 15px; */
+}
+
+/* insert-reference insert-ct  insert-sr insert-sofer insert-data-incarcare insert-locatie-incarcare insert-km-ramasi insert-data-descarcare insert-locatie-descarcare insert-eta-descarcare insert-price insert-km-gol insert-km-plin insert-pret-per-km insert-client*/
+
+.pagination-container {
+  /* text-align: center; */
+  flex-direction: column;
+  /* margin-right: right; */
+}
+
+.pagination-list {
+  gap: 1rem;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: dodgerblue;
+  font-weight: 600;
+}
+
+.limit-container {
+  align-self: flex-end;
+  margin-right: 20rem;
+}

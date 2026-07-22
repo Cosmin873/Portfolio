@@ -1,0 +1,251 @@
+[
+  {
+    "ansamblu": {
+      "ct": "AG97AKI",
+      "sr": "B133QWS",
+      "sofer1": "Cosmin Andreiescu"
+    },
+    "comanda": {
+      "incarcare": {
+        "ref": "REF32213asdawd1",
+        "data": "2026-07-16T00:00:00.000Z",
+        "ora": "10h30",
+        "locatie": "Paris, FR",
+        "status": "Planificată",
+        "info": "Încărcare la rampa 1"
+      },
+      "descarcare": {
+        "ref": "Ref182heua",
+        "data": "2026-07-17T00:00:00.000Z",
+        "ora": "09h00",
+        "locatie": "Dortmund, DE",
+        "status": "",
+        "info": ""
+      },
+      "pret": {
+        "valoare": 1400,
+        "moneda": "eur"
+      },
+      "client": "DSV"
+    },
+    "km": {
+      "gol": 60,
+      "plin": 899,
+      "rata": 1.4
+    }
+  },
+  {
+    "ansamblu": {
+      "ct": "AG97AKI",
+      "sr": "B133QWS",
+      "sofer1": "Nicolaus Copernicus"
+    },
+    "comanda": {
+      "incarcare": {
+        "ref": "REF32213asdawd1",
+        "data": "2026-07-18T00:00:00.000Z",
+        "ora": "10h30",
+        "locatie": "Paris, FR",
+        "status": "Planificată",
+        "info": "Încărcare la rampa 1"
+      },
+      "descarcare": {
+        "ref": "Ref182heua",
+        "data": "2026-07-19T00:00:00.000Z",
+        "ora": "09h00",
+        "locatie": "Dortmund, DE",
+        "status": "",
+        "info": ""
+      },
+      "pret": {
+        "valoare": 550,
+        "moneda": "eur"
+      },
+      "client": "Transgor"
+    },
+    "km": {
+      "gol": 60,
+      "plin": 899,
+      "rata": 1.4
+    }
+  },
+  {
+    "ansamblu": {
+      "ct": "AG97AKI",
+      "sr": "B133QWS",
+      "sofer1": "Hernan Cortez"
+    },
+    "comanda": {
+      "incarcare": {
+        "ref": "REF32213asdawd1",
+        "data": "2026-07-12T00:00:00.000Z",
+        "ora": "10h30",
+        "locatie": "Paris, FR",
+        "status": "Planificată",
+        "info": "Încărcare la rampa 1"
+      },
+      "descarcare": {
+        "ref": "Ref182heua",
+        "data": "2026-07-11T00:00:00.000Z",
+        "ora": "09h00",
+        "locatie": "Dortmund, DE",
+        "status": "",
+        "info": ""
+      },
+      "pret": {
+        "valoare": 1200,
+        "moneda": "eur"
+      },
+      "client": "Geodis"
+    },
+    "km": {
+      "gol": 60,
+      "plin": 899,
+      "rata": 1.4
+    }
+  },
+
+  {
+    "ansamblu": {
+      "ct": "AG97AKI",
+      "sr": "B133QWS",
+      "sofer1": "Montezuma"
+    },
+    "comanda": {
+      "incarcare": {
+        "ref": "REF32213asdawd1",
+        "data": "2026-07-10T00:00:00.000Z",
+        "ora": "10h30",
+        "locatie": "Paris, FR",
+        "status": "Planificată",
+        "info": "Încărcare la rampa 1"
+      },
+      "descarcare": {
+        "ref": "Ref182heua",
+        "data": "2026-07-11T00:00:00.000Z",
+        "ora": "13h30",
+        "locatie": "Dortmund, DE",
+        "status": "",
+        "info": ""
+      },
+      "pret": {
+        "valoare": 1800,
+        "moneda": "eur"
+      },
+      "client": "Fercam"
+    },
+    "km": {
+      "gol": 60,
+      "plin": 899,
+      "rata": 1.4
+    }
+  },
+
+  {
+    "ansamblu": {
+      "ct": "AG 26 AES",
+      "sr": "B 994 YLC",
+      "sofer1": "Cristofor Columb"
+    },
+    "comanda": {
+      "incarcare": {
+        "ref": "REF32213asdawd1",
+        "data": "2026-07-18T00:00:00.000Z",
+        "ora": "10h30",
+        "locatie": "Paris, FR",
+        "status": "Planificată",
+        "info": "Încărcare la rampa 1"
+      },
+      "descarcare": {
+        "ref": "Ref182heua",
+        "data": "2026-07-19T00:00:00.000Z",
+        "ora": "08h30",
+        "locatie": "Dortmund, DE",
+        "status": "",
+        "info": ""
+      },
+      "pret": {
+        "valoare": 840,
+        "moneda": "eur"
+      },
+      "client": "DSV"
+    },
+    "km": {
+      "gol": 60,
+      "plin": 899,
+      "rata": 1.4
+    }
+  },
+
+  {
+    "ansamblu": {
+      "ct": "AG 113 DMG",
+      "sr": "B 125 PRO",
+      "sofer1": "Amerigo Vespucci"
+    },
+    "comanda": {
+      "incarcare": {
+        "ref": "REF32213asdawd1",
+        "data": "2026-07-13T00:00:00.000Z",
+        "ora": "10h30",
+        "locatie": "Paris, FR",
+        "status": "Planificată",
+        "info": "Încărcare la rampa 1"
+      },
+      "descarcare": {
+        "ref": "Ref182heua",
+        "data": "2026-07-14T00:00:00.000Z",
+        "ora": "14h00",
+        "locatie": "Dortmund, DE",
+        "status": "",
+        "info": ""
+      },
+      "pret": {
+        "valoare": 2670,
+        "moneda": "eur"
+      },
+      "client": "Redfast"
+    },
+    "km": {
+      "gol": 60,
+      "plin": 899,
+      "rata": 1.4
+    }
+  },
+
+  {
+    "ansamblu": {
+      "ct": "AG 31 CCC",
+      "sr": "B 123 ZXC",
+      "sofer1": "Jackie Chan"
+    },
+    "comanda": {
+      "incarcare": {
+        "ref": "REF32213asdawd1",
+        "data": "2026-07-19T00:00:00.000Z",
+        "ora": "10h30",
+        "locatie": "Paris, FR",
+        "status": "Planificată",
+        "info": "Încărcare la rampa 1"
+      },
+      "descarcare": {
+        "ref": "Ref182heua",
+        "data": "2026-07-21T00:00:00.000Z",
+        "ora": "09h00",
+        "locatie": "Dortmund, DE",
+        "status": "",
+        "info": ""
+      },
+      "pret": {
+        "valoare": 370,
+        "moneda": "eur"
+      },
+      "client": "Kuehne & Nagel"
+    },
+    "km": {
+      "gol": 60,
+      "plin": 899,
+      "rata": 1.4
+    }
+  }
+]
