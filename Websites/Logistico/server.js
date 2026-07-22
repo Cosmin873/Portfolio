@@ -10,3 +10,5 @@ mongoose.connect(DB).then((con) => {
 app.listen(PORT, () => {
   console.log(`Server is running on PORT: ${PORT}`);
 });
+
+// Test
